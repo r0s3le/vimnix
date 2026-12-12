@@ -1,6 +1,9 @@
 # minimal docker-compose build file for vimnix
 services:
   man:
-    build: .
+    build:
+      context: . 
+      args: 
+        - DOCKER_USER=r0s3le
     image: vimnix:v1
 
