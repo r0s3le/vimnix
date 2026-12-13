@@ -7,8 +7,6 @@ pkgs.buildEnv {
     git
     fish
     tmux
-    neovim
-    ripgrep
-    vimPlugins.nvim-treesitter.withAllGrammars
+    vim
   ];
 }
